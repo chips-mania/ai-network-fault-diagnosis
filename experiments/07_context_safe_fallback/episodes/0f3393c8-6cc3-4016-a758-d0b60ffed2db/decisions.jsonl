@@ -1,0 +1,34 @@
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "scan_network", "solver_turn": 0}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "discover_neighbors", "solver_turn": 1}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for discover_neighbors.", "selected": {"device": "device_0"}, "solver_turn": 1}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_status", "solver_turn": 2}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_status.", "selected": {"device": "device_0"}, "solver_turn": 2}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "ping", "solver_turn": 3}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for ping.", "selected": {"source": "device_0", "destination": "device_2"}, "solver_turn": 3}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_status", "solver_turn": 4}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_status.", "selected": {"device": "device_1"}, "solver_turn": 4}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "discover_neighbors", "solver_turn": 5}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for discover_neighbors.", "selected": {"device": "device_1"}, "solver_turn": 5}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_status", "solver_turn": 6}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_status.", "selected": {"device": "device_1"}, "solver_turn": 6}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_interfaces", "solver_turn": 7}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_interfaces.", "selected": {"device": "device_1"}, "solver_turn": 7}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_status", "solver_turn": 8}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_status.", "selected": {"device": "device_1"}, "solver_turn": 8}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_interfaces", "solver_turn": 9}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_interfaces.", "selected": {"device": "device_1"}, "solver_turn": 9}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_status", "solver_turn": 10}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_status.", "selected": {"device": "device_1"}, "solver_turn": 10}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "discover_neighbors", "solver_turn": 11}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for discover_neighbors.", "selected": {"device": "device_1"}, "solver_turn": 11}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "traceroute", "solver_turn": 12}
+{"mode": "tree_partition", "parts": 6, "budget": 24000, "purpose": "Select arguments for traceroute.", "selected": {"source": "device_0", "destination": "device_2"}, "solver_turn": 12}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "traceroute", "solver_turn": 13}
+{"mode": "tree_partition", "parts": 6, "budget": 24000, "purpose": "Select arguments for traceroute.", "selected": {"source": "device_0", "destination": "device_2"}, "solver_turn": 13}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "traceroute", "solver_turn": 14}
+{"mode": "tree_partition", "parts": 7, "budget": 24000, "purpose": "Select arguments for traceroute.", "selected": {"source": "device_0", "destination": "device_2"}, "solver_turn": 14}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "traceroute", "solver_turn": 15}
+{"mode": "tree_partition", "parts": 7, "budget": 24000, "purpose": "Select arguments for traceroute.", "selected": {"source": "device_0", "destination": "device_2"}, "solver_turn": 15}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "submit_diagnosis", "solver_turn": 16}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select fault_type for submit_diagnosis.", "selected": "performance_degradation", "solver_turn": 16}
+{"mode": "tree_partition", "parts": 3, "budget": 24000, "purpose": "Select location for predicted fault_type performance_degradation.", "selected": "device_0->device_2", "solver_turn": 16}

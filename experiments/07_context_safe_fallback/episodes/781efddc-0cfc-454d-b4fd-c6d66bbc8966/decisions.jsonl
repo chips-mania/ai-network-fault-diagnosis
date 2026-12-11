@@ -1,0 +1,20 @@
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "scan_network", "solver_turn": 0}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "discover_neighbors", "solver_turn": 1}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for discover_neighbors.", "selected": {"device": "L0_D0"}, "solver_turn": 1}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "discover_neighbors", "solver_turn": 2}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for discover_neighbors.", "selected": {"device": "L0_D0"}, "solver_turn": 2}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "discover_neighbors", "solver_turn": 3}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for discover_neighbors.", "selected": {"device": "L1_D0"}, "solver_turn": 3}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "discover_neighbors", "solver_turn": 4}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for discover_neighbors.", "selected": {"device": "L1_D1"}, "solver_turn": 4}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_status", "solver_turn": 5}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_status.", "selected": {"device": "L1_D0"}, "solver_turn": 5}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "ping", "solver_turn": 6}
+{"mode": "raw", "parts": 1, "budget": 24000, "purpose": "Select arguments for ping.", "selected": {"source": "L0_D0", "destination": "L1_D1"}, "solver_turn": 6}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "traceroute", "solver_turn": 7}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for traceroute.", "selected": {"source": "L0_D0", "destination": "L1_D1"}, "solver_turn": 7}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "check_interfaces", "solver_turn": 8}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select arguments for check_interfaces.", "selected": {"device": "L0_D0"}, "solver_turn": 8}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select the next tool.", "selected": "submit_diagnosis", "solver_turn": 9}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select fault_type for submit_diagnosis.", "selected": "link_failure", "solver_turn": 9}
+{"mode": "compressed", "parts": 1, "budget": 24000, "purpose": "Select location for predicted fault_type link_failure.", "selected": "L0_D0->L1_D1", "solver_turn": 9}
