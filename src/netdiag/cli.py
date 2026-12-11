@@ -17,7 +17,7 @@ def main(argv=None):
     run.add_argument('--out', type=Path, required=True, help='new or resumable run directory')
     summary = commands.add_parser('summarize', help='recompute summary.json for a run directory')
     summary.add_argument('run_dir', type=Path)
-    commands.add_parser('table', help='regenerate RESULTS.md from experiments/')
+    commands.add_parser('table', help='regenerate the results tables in README.md from experiments/')
     args = parser.parse_args(argv)
 
     if args.command == 'fetch-data':
