@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Reference data fetched from the NetHeal leaderboard (no redistribution license)
+data/reference/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Raw run logs (kept locally only)
+**/requests.jsonl
+**/request_started.jsonl
+**/helpers.jsonl
+**/execution.log
+
+# Small raw-log fixture used by the replay tests
+!tests/fixtures/**
