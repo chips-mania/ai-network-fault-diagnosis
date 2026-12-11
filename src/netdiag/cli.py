@@ -18,6 +18,7 @@ def main(argv=None):
     summary = commands.add_parser('summarize', help='recompute summary.json for a run directory')
     summary.add_argument('run_dir', type=Path)
     commands.add_parser('table', help='regenerate the results tables in README.md from experiments/')
+    commands.add_parser('figures', help='redraw the README figures in docs/assets/ (needs local request logs)')
     args = parser.parse_args(argv)
 
     if args.command == 'fetch-data':
@@ -39,6 +40,10 @@ def main(argv=None):
         from . import results_table
         path = results_table.write()
         print(f'wrote {path}')
+    elif args.command == 'figures':
+        from . import figures
+        for path in figures.write():
+            print(f'wrote {path}')
 
 
 if __name__ == '__main__':
